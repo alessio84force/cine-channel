@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+
+# Next.js build
+.next/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+

@@ -1,0 +1,25 @@
+export default function Home() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-white">
+      <h1 className="text-5xl font-bold text-black">
+        🎬 Benvenuto su Cine Channel
+      </h1>
+    </div>
+  );
+export default function Home() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-white">
+      <h1 className="text-5xl font-bold text-black">
+        🎬 Benvenuto su Cine Channel
+      </h1>
+    </div>
+  );
+}export default function Home() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-gray-900">
+      <h1 className="text-5xl font-extrabold text-red-500">
+        TAILWIND FUNZIONA 🚀
+      </h1>
+    </div>
+  );
+}
